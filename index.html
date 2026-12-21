@@ -1,0 +1,25 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DevPulse — GitHub Profile Analyzer</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <main>
+    <h1>DevPulse</h1>
+    <p>Analyze any GitHub profile instantly.</p>
+    <div class="search">
+      <input id="username" placeholder="Enter GitHub username (e.g. torvalds)" />
+      <button onclick="analyze()">Analyze</button>
+    </div>
+    <section id="result" class="hidden">
+      <div id="profile"></div>
+      <canvas id="langChart"></canvas>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
